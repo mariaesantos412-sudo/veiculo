@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cálculo Seguro e IPVA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>🚗 Cálculo Seguro e IPVA</h1>
+
+  <form id="formVeiculo">
+    <input type="text" id="modelo" placeholder="Modelo" required>
+    <input type="text" id="marca" placeholder="Marca" required>
+    <input type="text" id="placa" placeholder="Placa" required>
+    <input type="number" id="ano" placeholder="Ano de fabricação" required>
+    <input type="number" id="valor" placeholder="Valor do veículo" required>
+
+    <div class="combustivel">
+      <input type="radio" id="gasolina" name="combustivel" value="gasolina" required>
+      <label for="gasolina">⛽ Gasolina</label>
+
+      <input type="radio" id="etanol" name="combustivel" value="etanol">
+      <label for="etanol">🌿 Etanol</label>
+
+      <input type="radio" id="bicombustivel" name="combustivel" value="bicombustivel">
+      <label for="bicombustivel">🔄 Flex</label>
+
+      <input type="radio" id="hibrido" name="combustivel" value="hibrido">
+      <label for="hibrido">⚡ Híbrido</label>
+
+      <input type="radio" id="eletrico" name="combustivel" value="eletrico">
+      <label for="eletrico">🔋 Elétrico</label>
+    </div>
+
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <h2>📋 Veículos cadastrados</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Modelo</th>
+        <th>Marca</th>
+        <th>Placa</th>
+        <th>Idade</th>
+        <th>Valor do Veículo</th> <!-- NOVO -->
+        <th>Seguro</th>
+        <th>IPVA</th>
+        <th>Total</th>
+        <th>Ação</th>
+      </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+  </table>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
